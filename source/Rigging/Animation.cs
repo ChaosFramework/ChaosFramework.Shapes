@@ -170,7 +170,7 @@ namespace ChaosFramework.Shapes.Rigging
                 if (bone != null)
                     bone.influences.Add(new Rig.Influence(GetTransform(bone.name, progression), weight.Value * totalWeight));
                 else
-                    System.Diagnostics.Debug.Fail($"Action {name} tries to animate bone \"{weight.Key}\" that does not exist in rig.");
+                    System.Diagnostics.Debug.WriteLine($"Action {name} tries to animate bone \"{weight.Key}\" that does not exist in rig.");
             }
         }
 
